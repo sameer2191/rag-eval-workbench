@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">RAG evaluation dashboard preview</title>
+  <desc id="desc">Static preview of aggregate RAG evaluation metrics and per-question cards.</desc>
+  <rect width="1200" height="720" fill="#f6f7f9"/>
+  <rect x="56" y="44" width="1088" height="92" fill="#f6f7f9" stroke="#d9dee7"/>
+  <text x="72" y="88" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1f2937">RAG Evaluation Dashboard</text>
+  <text x="72" y="116" font-family="Arial, sans-serif" font-size="16" fill="#667085">Offline benchmark results for deterministic retrieval, synthesis, and heuristic judging.</text>
+  <text x="930" y="84" font-family="Arial, sans-serif" font-size="14" fill="#667085">Run ID: demo</text>
+  <text x="930" y="108" font-family="Arial, sans-serif" font-size="14" fill="#667085">Questions: 5</text>
+  <g transform="translate(56 164)">
+    <rect width="204" height="118" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="16" y="30" font-family="Arial, sans-serif" font-size="14" fill="#667085">Retrieval@k</text>
+    <text x="16" y="72" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2937">1.00</text>
+    <text x="16" y="100" font-family="Arial, sans-serif" font-size="12" fill="#667085">Expected source in top-k</text>
+  </g>
+  <g transform="translate(278 164)">
+    <rect width="204" height="118" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="16" y="30" font-family="Arial, sans-serif" font-size="14" fill="#667085">Groundedness</text>
+    <text x="16" y="72" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2937">0.94</text>
+    <text x="16" y="100" font-family="Arial, sans-serif" font-size="12" fill="#667085">Supported answer terms</text>
+  </g>
+  <g transform="translate(500 164)">
+    <rect width="204" height="118" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="16" y="30" font-family="Arial, sans-serif" font-size="14" fill="#667085">Risk</text>
+    <text x="16" y="72" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2937">0.06</text>
+    <text x="16" y="100" font-family="Arial, sans-serif" font-size="12" fill="#667085">Lower is better</text>
+  </g>
+  <g transform="translate(722 164)">
+    <rect width="204" height="118" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="16" y="30" font-family="Arial, sans-serif" font-size="14" fill="#667085">Latency</text>
+    <text x="16" y="72" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2937">1.2 ms</text>
+    <text x="16" y="100" font-family="Arial, sans-serif" font-size="12" fill="#667085">Average local time</text>
+  </g>
+  <g transform="translate(944 164)">
+    <rect width="200" height="118" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="16" y="30" font-family="Arial, sans-serif" font-size="14" fill="#667085">Cost</text>
+    <text x="16" y="72" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1f2937">$0</text>
+    <text x="16" y="100" font-family="Arial, sans-serif" font-size="12" fill="#667085">No paid API keys</text>
+  </g>
+  <g transform="translate(56 318)">
+    <rect width="1088" height="152" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="18" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2937">q1: What retrieval strategy does the assistant use?</text>
+    <rect x="18" y="56" width="104" height="26" rx="13" fill="#fbfcfd" stroke="#d9dee7"/>
+    <text x="30" y="74" font-family="Arial, sans-serif" font-size="12" fill="#667085">retrieval@k 1.00</text>
+    <rect x="134" y="56" width="122" height="26" rx="13" fill="#fbfcfd" stroke="#d9dee7"/>
+    <text x="146" y="74" font-family="Arial, sans-serif" font-size="12" fill="#667085">groundedness 1.00</text>
+    <text x="18" y="112" font-family="Arial, sans-serif" font-size="15" fill="#344054">The workbench indexes every chunk with a hashed TF-IDF vector. Query text uses the same hashing function...</text>
+  </g>
+  <g transform="translate(56 492)">
+    <rect width="1088" height="152" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+    <text x="18" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2937">q2: Which metrics are tracked for each benchmark question?</text>
+    <rect x="18" y="56" width="104" height="26" rx="13" fill="#fbfcfd" stroke="#d9dee7"/>
+    <text x="30" y="74" font-family="Arial, sans-serif" font-size="12" fill="#667085">retrieval@k 1.00</text>
+    <rect x="134" y="56" width="122" height="26" rx="13" fill="#fbfcfd" stroke="#d9dee7"/>
+    <text x="146" y="74" font-family="Arial, sans-serif" font-size="12" fill="#667085">groundedness 0.93</text>
+    <text x="18" y="112" font-family="Arial, sans-serif" font-size="15" fill="#344054">Core evaluation metrics are retrieval@k, groundedness, answer relevance, hallucination risk, latency_ms...</text>
+  </g>
+</svg>

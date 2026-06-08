@@ -1,0 +1,37 @@
+[
+  {
+    "id": "q1",
+    "question": "What retrieval strategy does the assistant use?",
+    "expected_doc_ids": ["architecture"],
+    "expected_answer": "The assistant indexes chunks with hashed TF-IDF vectors and ranks them with cosine similarity.",
+    "must_include": ["hashed TF-IDF", "cosine similarity"]
+  },
+  {
+    "id": "q2",
+    "question": "Which metrics are tracked for each benchmark question?",
+    "expected_doc_ids": ["llmops-runbook"],
+    "expected_answer": "The benchmark tracks retrieval@k, groundedness, answer relevance, hallucination risk, latency_ms, and estimated_cost_usd.",
+    "must_include": ["retrieval@k", "groundedness", "hallucination risk", "latency_ms", "estimated_cost_usd"]
+  },
+  {
+    "id": "q3",
+    "question": "What should the assistant do when no source supports an answer?",
+    "expected_doc_ids": ["incident-policy"],
+    "expected_answer": "It should say there is insufficient evidence and avoid guessing or fabricating policy details.",
+    "must_include": ["insufficient evidence", "must not guess"]
+  },
+  {
+    "id": "q4",
+    "question": "How does the demo avoid paid API keys?",
+    "expected_doc_ids": ["cost-controls"],
+    "expected_answer": "The demo uses only the Python standard library, runs locally, does not call external services, and has zero estimated local cost.",
+    "must_include": ["Python standard library", "does not call external services", "zero"]
+  },
+  {
+    "id": "q5",
+    "question": "Why are traces useful for LLMOps debugging?",
+    "expected_doc_ids": ["llmops-runbook"],
+    "expected_answer": "Traces show the question id, retrieved context ids, rank scores, latency, and metrics so engineers can isolate retrieval, synthesis, or evaluation failures.",
+    "must_include": ["trace", "retrieved context ids", "debug"]
+  }
+]
