@@ -4,9 +4,9 @@ Offline, standard-library RAG evaluation workbench for testing retrieval quality
 
 ![Dashboard preview](docs/artifacts/dashboard-preview.svg)
 
-## Why This Project Matters
+## Engineering Scope
 
-This repository is built as a portfolio-grade AI/ML/LLMOps project. It shows the practical engineering around RAG systems that hiring teams care about:
+RAG Eval Workbench implements a compact evaluation harness for retrieval-augmented generation systems. It focuses on operational pieces that are easy to miss in prototypes:
 
 - deterministic document loading and chunking;
 - local vector-style retrieval with hashed TF-IDF and cosine similarity;
@@ -138,9 +138,9 @@ python -m rag_eval_workbench demo \
   pyproject.toml
 ```
 
-## Resume Relevance
+## Production Concerns
 
-This project maps directly to AI engineer and LLMOps responsibilities:
+The project covers common operating concerns for RAG systems:
 
 - eval harness design for RAG quality gates;
 - deterministic local baseline before paid model integrations;

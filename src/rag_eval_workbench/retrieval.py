@@ -82,8 +82,8 @@ def _term_counts(tokens: Iterable[str]) -> dict[str, int]:
 class HashVectorRetriever:
     """Sparse hashed TF-IDF retriever.
 
-    The implementation gives portfolio reviewers a real retrieval component
-    without requiring numpy, FAISS, an embedding model, or a remote vector DB.
+    The implementation provides a real retrieval component without requiring
+    numpy, FAISS, an embedding model, or a remote vector DB.
     """
 
     def __init__(self, chunks: Iterable[Chunk], dimensions: int = 384) -> None:
